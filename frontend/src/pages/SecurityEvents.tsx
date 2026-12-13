@@ -83,7 +83,7 @@ export const SecurityEvents: React.FC = () => {
 
         <div className="flex items-center gap-3">
           <a
-            href="/api/powerbi/export/fact_security_events"
+            href="https://sentineliq-backend-hf31.onrender.com/api/powerbi/export/fact_security_events"
             className="flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-sentinel-850 border border-sentinel-700/60 hover:border-cyan-500/60 text-xs font-mono text-slate-200 transition-colors"
           >
             <Download className="w-3.5 h-3.5 text-cyan-400" />

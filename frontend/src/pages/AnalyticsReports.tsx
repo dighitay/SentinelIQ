@@ -558,7 +558,7 @@ export const AnalyticsReports: React.FC = () => {
               <p className="text-xs text-slate-400 mt-0.5">{outliers.security_note}</p>
             </div>
             <a
-              href={`/api/eda/outliers/export?z_threshold=${zThreshold}&outlier_field=${outlierField}`}
+             href={`https://sentineliq-backend-hf31.onrender.com/api/eda/outliers/export?z_threshold=${zThreshold}&outlier_field=${outlierField}`}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sentinel-850 border border-sentinel-700 text-xs font-medium text-cyan-300 self-start"
             >
               <Download className="w-3.5 h-3.5" />

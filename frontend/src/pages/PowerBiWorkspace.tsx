@@ -58,7 +58,7 @@ export const PowerBiWorkspace: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
           <a
-            href="/api/powerbi/export/fact_security_events"
+           href="https://sentineliq-backend-hf31.onrender.com/api/powerbi/export/fact_security_events"
             className="p-4 rounded-lg bg-sentinel-850 hover:bg-sentinel-800 border border-sentinel-700/60 hover:border-cyan-500/60 transition-all flex items-center justify-between text-xs font-mono group"
           >
             <div>
@@ -71,7 +71,7 @@ export const PowerBiWorkspace: React.FC = () => {
           </a>
 
           <a
-            href="/api/powerbi/export/dim_assets"
+            href="https://sentineliq-backend-hf31.onrender.com/api/powerbi/export/dim_assets"
             className="p-4 rounded-lg bg-sentinel-850 hover:bg-sentinel-800 border border-sentinel-700/60 hover:border-cyan-500/60 transition-all flex items-center justify-between text-xs font-mono group"
           >
             <div>
@@ -84,7 +84,7 @@ export const PowerBiWorkspace: React.FC = () => {
           </a>
 
           <a
-            href="/api/powerbi/export/dim_vulnerabilities"
+            href="https://sentineliq-backend-hf31.onrender.com/api/powerbi/export/dim_vulnerabilities"
             className="p-4 rounded-lg bg-sentinel-850 hover:bg-sentinel-800 border border-sentinel-700/60 hover:border-cyan-500/60 transition-all flex items-center justify-between text-xs font-mono group"
           >
             <div>
@@ -97,7 +97,7 @@ export const PowerBiWorkspace: React.FC = () => {
           </a>
 
           <a
-            href="/api/powerbi/export/bridge_asset_vulnerabilities"
+           href="https://sentineliq-backend-hf31.onrender.com/api/powerbi/export/bridge_asset_vulnerabilities"
             className="p-4 rounded-lg bg-sentinel-850 hover:bg-sentinel-800 border border-sentinel-700/60 hover:border-cyan-500/60 transition-all flex items-center justify-between text-xs font-mono group"
           >
             <div>
@@ -110,7 +110,7 @@ export const PowerBiWorkspace: React.FC = () => {
           </a>
 
           <a
-            href="/api/powerbi/export/fact_incidents"
+           href="https://sentineliq-backend-hf31.onrender.com/api/powerbi/export/fact_incidents"
             className="p-4 rounded-lg bg-sentinel-850 hover:bg-sentinel-800 border border-sentinel-700/60 hover:border-cyan-500/60 transition-all flex items-center justify-between text-xs font-mono group"
           >
             <div>

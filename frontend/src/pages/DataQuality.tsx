@@ -441,7 +441,7 @@ export const DataQuality: React.FC = () => {
             <div className="flex items-center gap-2">
               {quarantined.length > 0 && (
                 <a
-                  href="/api/ingestion/quarantined/export"
+                  href="https://sentineliq-backend-hf31.onrender.com/api/ingestion/quarantined/export"
                   className="text-[10px] font-mono px-2 py-0.5 rounded bg-sentinel-850 hover:bg-sentinel-800 text-cyan-300 border border-sentinel-700 flex items-center gap-1"
                 >
                   <Download className="w-3 h-3" />
