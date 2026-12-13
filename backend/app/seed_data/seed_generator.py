@@ -257,6 +257,7 @@ def seed_database(db: Session):
         error_summary="Baseline enterprise event collection loaded successfully."
     )
     db.add(batch)
+    db.flush()
 
     # Initial events
     sample_events = [
