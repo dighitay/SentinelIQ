@@ -105,7 +105,7 @@ export const DataQuality: React.FC = () => {
         </div>
 
         <a
-          href="/api/eda/report"
+         href="https://sentineliq-backend-hf31.onrender.com/api/eda/report"
           className="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-sentinel-850 border border-sentinel-700/60 hover:border-cyan-500/60 text-xs font-medium text-cyan-300 transition-colors self-start sm:self-auto"
         >
           <Download className="w-4 h-4" />
