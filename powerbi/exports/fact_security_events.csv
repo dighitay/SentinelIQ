@@ -1,0 +1,186 @@
+event_id,timestamp,source_ip,dest_ip,port,protocol,username,event_type,category,severity,severity_score,action_taken,is_suspicious,asset_id
+EVT-SEED-001,2026-10-22T12:01:31.418847,45.154.255.89,10.0.2.14,389,TCP,analyst.user2,Network Port Query,Network,Low,1.0,Logged,1,SRV-PAYMENT-01
+EVT-SEED-002,2026-10-22T10:01:31.418847,192.168.1.50,10.0.2.14,443,TCP,analyst.user3,Successful Login,Authentication,Low,1.0,Logged,0,SRV-PAYMENT-01
+EVT-SEED-003,2026-10-22T08:01:31.418847,45.154.255.89,10.0.1.5,389,TCP,adams.smith,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SEED-004,2026-10-22T06:01:31.418847,192.168.1.50,10.0.2.14,443,TCP,analyst.user1,Successful Login,Authentication,Low,1.0,Blocked,0,SRV-PAYMENT-01
+EVT-SEED-005,2026-10-22T04:01:31.418847,45.154.255.89,10.0.2.14,389,TCP,analyst.user2,Network Port Query,Network,Low,1.0,Logged,1,SRV-PAYMENT-01
+EVT-SEED-006,2026-10-22T02:01:31.418847,192.168.1.50,10.0.1.5,443,TCP,adams.smith,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SEED-007,2026-10-22T00:01:31.418847,45.154.255.89,10.0.2.14,389,TCP,analyst.user4,Network Port Query,Network,Low,1.0,Logged,1,SRV-PAYMENT-01
+EVT-SEED-008,2026-10-21T22:01:31.418847,192.168.1.50,10.0.2.14,443,TCP,analyst.user1,Successful Login,Authentication,Low,1.0,Blocked,0,SRV-PAYMENT-01
+EVT-SEED-009,2026-10-21T20:01:31.418847,45.154.255.89,10.0.1.5,389,TCP,adams.smith,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SEED-010,2026-10-21T18:01:31.418847,192.168.1.50,10.0.2.14,443,TCP,analyst.user3,Successful Login,Authentication,Low,1.0,Logged,0,SRV-PAYMENT-01
+EVT-SEED-011,2026-10-21T16:01:31.418847,45.154.255.89,10.0.2.14,389,TCP,analyst.user4,Network Port Query,Network,Low,1.0,Logged,1,SRV-PAYMENT-01
+EVT-SEED-012,2026-10-21T14:01:31.418847,192.168.1.50,10.0.1.5,443,TCP,adams.smith,Failed Login,Authentication,High,3.0,Blocked,1,DC-PROD-01
+EVT-SEED-013,2026-10-21T12:01:31.418847,45.154.255.89,10.0.2.14,389,TCP,analyst.user2,Network Port Query,Network,Low,1.0,Logged,1,SRV-PAYMENT-01
+EVT-SEED-014,2026-10-21T10:01:31.418847,192.168.1.50,10.0.2.14,443,TCP,analyst.user3,Successful Login,Authentication,Low,1.0,Logged,0,SRV-PAYMENT-01
+EVT-SEED-015,2026-10-21T08:01:31.418847,45.154.255.89,10.0.1.5,389,TCP,adams.smith,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SEED-016,2026-10-21T06:01:31.418847,192.168.1.50,10.0.2.14,443,TCP,analyst.user1,Successful Login,Authentication,Low,1.0,Blocked,0,SRV-PAYMENT-01
+EVT-SEED-017,2026-10-21T04:01:31.418847,45.154.255.89,10.0.2.14,389,TCP,analyst.user2,Network Port Query,Network,Low,1.0,Logged,1,SRV-PAYMENT-01
+EVT-SEED-018,2026-10-21T02:01:31.418847,192.168.1.50,10.0.1.5,443,TCP,adams.smith,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-296B2C-01,2026-10-22T14:28:54.804157,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-01C797-02,2026-10-22T14:43:54.804157,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-6123FA-03,2026-10-22T14:45:54.804157,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-22F349-04,2026-10-22T14:47:54.804157,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-57221F-05,2026-10-22T14:51:54.804157,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-07E342-06,2026-10-22T14:58:54.804157,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-4604E7-07,2026-10-22T15:05:54.804157,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-212185-01,2026-10-22T14:48:41.352362,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-74E313-02,2026-10-22T15:03:41.352362,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-18D2D6-03,2026-10-22T15:05:41.352362,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-B02B02-04,2026-10-22T15:07:41.352362,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-A5ACE9-05,2026-10-22T15:11:41.352362,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-941EAF-06,2026-10-22T15:18:41.352362,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-A9732E-07,2026-10-22T15:25:41.352362,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-FE8BB3-01,2026-10-22T14:48:54.585120,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-6F753B-02,2026-10-22T15:03:54.585120,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-4C5AA4-03,2026-10-22T15:05:54.585120,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-CE3D50-04,2026-10-22T15:07:54.585120,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-386AD7-05,2026-10-22T15:11:54.585120,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-EB05F4-06,2026-10-22T15:18:54.585120,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-7329F0-07,2026-10-22T15:25:54.585120,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-AUTH-1001,2026-10-22T08:15:20,198.51.100.42,10.0.1.5,445,TCP,sarah.connor,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-AUTH-1002,2026-10-22T08:16:05,198.51.100.42,10.0.1.5,445,TCP,sarah.connor,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-AUTH-1003,2026-10-22T08:17:11,198.51.100.42,10.0.1.5,445,TCP,sarah.connor,Failed Login,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-AUTH-1004,2026-10-22T08:20:44,198.51.100.42,10.0.1.5,445,TCP,sarah.connor,Successful Login,Authentication,Low,1.0,Allowed,0,DC-PROD-01
+EVT-AUTH-1005,2026-10-22T08:30:12,10.0.1.5,10.0.1.5,0,TCP,sarah.connor,Privilege Escalation,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-AUTH-1006,2026-10-22T09:05:00,185.220.101.5,10.0.2.14,8080,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Blocked,1,SRV-PAYMENT-01
+EVT-AUTH-1007,2026-10-22T09:15:30,10.0.3.20,10.0.3.20,5432,TCP,db_service_user,Database Query Spike,Access Control,Low,1.0,Allowed,0,SRV-DB-CLUSTER
+EVT-AUTH-1008,2026-10-22T09:40:15,192.168.1.105,10.0.1.5,88,TCP,michael.scott,Kerberos Ticket Request,Authentication,Low,1.0,Allowed,0,DC-PROD-01
+EVT-AUTH-1009,2026-10-22T10:00:22,192.168.1.108,10.0.10.45,3389,TCP,dwight.schrute,Failed Login,Authentication,Medium,2.0,Blocked,1,WS-EXEC-09
+EVT-AUTH-1010,2026-10-22T10:25:50,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beacon,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-9B17C7-01,2026-10-22T14:55:28.159684,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-F988FC-02,2026-10-22T15:10:28.159684,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-061116-03,2026-10-22T15:12:28.159684,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-63F7E7-04,2026-10-22T15:14:28.159684,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-5AF1F6-05,2026-10-22T15:18:28.159684,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-D96517-06,2026-10-22T15:25:28.159684,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-A85D13-07,2026-10-22T15:32:28.159684,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-167C53-01,2026-10-22T14:55:49.338551,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-EF4789-02,2026-10-22T15:10:49.338551,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-2BFEB7-03,2026-10-22T15:12:49.338551,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-552822-04,2026-10-22T15:14:49.338551,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-7FBB16-05,2026-10-22T15:18:49.338551,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-DE01F6-06,2026-10-22T15:25:49.338551,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-A2ED43-07,2026-10-22T15:32:49.338551,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-E0AC92-01,2026-10-22T14:55:51.327670,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-2BB23B-02,2026-10-22T15:10:51.327670,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-036221-03,2026-10-22T15:12:51.327670,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-DC992F-04,2026-10-22T15:14:51.327670,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-F75023-05,2026-10-22T15:18:51.327670,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-FE8A15-06,2026-10-22T15:25:51.327670,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-C422FC-07,2026-10-22T15:32:51.327670,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-8AF44E-01,2026-10-22T14:59:34.662467,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-F78043-02,2026-10-22T15:14:34.662467,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-F3C64B-03,2026-10-22T15:16:34.662467,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-55E6FB-04,2026-10-22T15:18:34.662467,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-911D83-05,2026-10-22T15:22:34.662467,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-8BF54B-06,2026-10-22T15:29:34.662467,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-5C0BB3-07,2026-10-22T15:36:34.662467,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-65570A-01,2026-10-22T14:59:38.127068,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-DBD661-02,2026-10-22T15:14:38.127068,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-0008B8-03,2026-10-22T15:16:38.127068,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-D90251-04,2026-10-22T15:18:38.127068,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-1E4CD2-05,2026-10-22T15:22:38.127068,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-3AB0E2-06,2026-10-22T15:29:38.127068,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-2E9A6B-07,2026-10-22T15:36:38.127068,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-ABE46C-01,2026-10-22T14:59:39.071886,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-8159BA-02,2026-10-22T15:14:39.071886,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-50F374-03,2026-10-22T15:16:39.071886,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-CA26B4-04,2026-10-22T15:18:39.071886,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-9C3A9A-05,2026-10-22T15:22:39.071886,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-7022E1-06,2026-10-22T15:29:39.071886,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-0519BC-07,2026-10-22T15:36:39.071886,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-0C48C4-01,2026-10-22T14:59:40.903905,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-262961-02,2026-10-22T15:14:40.903905,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-520E46-03,2026-10-22T15:16:40.903905,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-FB7C8B-04,2026-10-22T15:18:40.903905,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-E7EEFF-05,2026-10-22T15:22:40.903905,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-4A3D7A-06,2026-10-22T15:29:40.903905,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-7A29CC-07,2026-10-22T15:36:40.903905,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-896630-01,2026-10-22T14:59:47.501628,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-15BDD3-02,2026-10-22T15:14:47.501628,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-D771C7-03,2026-10-22T15:16:47.501628,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-4B76D5-04,2026-10-22T15:18:47.501628,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-1A5F15-05,2026-10-22T15:22:47.501628,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-0C05C3-06,2026-10-22T15:29:47.501628,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-9287DE-07,2026-10-22T15:36:47.501628,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-8C999A-01,2026-10-22T14:59:52.083320,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-745311-02,2026-10-22T15:14:52.083320,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-07236E-03,2026-10-22T15:16:52.083320,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-165F2A-04,2026-10-22T15:18:52.083320,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-680AD1-05,2026-10-22T15:22:52.083320,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-ADF0B4-06,2026-10-22T15:29:52.083320,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-4CF874-07,2026-10-22T15:36:52.083320,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-9EF037-01,2026-10-22T15:58:26.628599,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-38386E-02,2026-10-22T16:13:26.628599,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-36C926-03,2026-10-22T16:15:26.628599,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-830B20-04,2026-10-22T16:17:26.628599,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-46A111-05,2026-10-22T16:21:26.628599,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-048E11-06,2026-10-22T16:28:26.628599,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-349562-07,2026-10-22T16:35:26.628599,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-A3A221-01,2026-12-11T17:05:38.001611,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-49CC76-02,2026-12-11T17:20:38.001611,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-72823A-03,2026-12-11T17:22:38.001611,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-48611C-04,2026-12-11T17:24:38.001611,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-FD9DA0-05,2026-12-11T17:28:38.001611,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-686C9F-06,2026-12-11T17:35:38.001611,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-0D01F9-07,2026-12-11T17:42:38.001611,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-B745A7-01,2026-12-11T17:05:44.044409,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-CCBBAF-02,2026-12-11T17:20:44.044409,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-AD1C54-03,2026-12-11T17:22:44.044409,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-B402D7-04,2026-12-11T17:24:44.044409,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-0F7F72-05,2026-12-11T17:28:44.044409,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-DD3838-06,2026-12-11T17:35:44.044409,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-3A7F53-07,2026-12-11T17:42:44.044409,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-267A20-01,2026-12-11T17:05:48.957115,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-A94547-02,2026-12-11T17:20:48.957115,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-B157CE-03,2026-12-11T17:22:48.957115,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-B1B7CA-04,2026-12-11T17:24:48.957115,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-A00431-05,2026-12-11T17:28:48.957115,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-8D12B1-06,2026-12-11T17:35:48.957115,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-072B7C-07,2026-12-11T17:42:48.957115,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-ABA6CA-01,2026-12-11T17:08:59.118462,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-69EF59-02,2026-12-11T17:23:59.118462,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-148FAF-03,2026-12-11T17:25:59.118462,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-C102A0-04,2026-12-11T17:27:59.118462,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-EEA8AD-05,2026-12-11T17:31:59.118462,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-796E05-06,2026-12-11T17:38:59.118462,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-8A2035-07,2026-12-11T17:45:59.118462,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-60FC40-01,2026-12-11T17:17:49.414868,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-BAD876-02,2026-12-11T17:32:49.414868,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-E6BC81-03,2026-12-11T17:34:49.414868,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-721A17-04,2026-12-11T17:36:49.414868,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-FE3899-05,2026-12-11T17:40:49.414868,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-6877C3-06,2026-12-11T17:47:49.414868,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-02943A-07,2026-12-11T17:54:49.414868,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-492600-01,2026-12-11T17:18:00.807537,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-1E3804-02,2026-12-11T17:33:00.807537,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-3746D5-03,2026-12-11T17:35:00.807537,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-87FD07-04,2026-12-11T17:37:00.807537,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-424D27-05,2026-12-11T17:41:00.807537,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-937FAB-06,2026-12-11T17:48:00.807537,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-295C41-07,2026-12-11T17:55:00.807537,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-E061B0-01,2026-12-11T17:18:25.395340,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-A5CE4D-02,2026-12-11T17:33:25.395340,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-453028-03,2026-12-11T17:35:25.395340,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-D102F7-04,2026-12-11T17:37:25.395340,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-55A409-05,2026-12-11T17:41:25.395340,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-27F034-06,2026-12-11T17:48:25.395340,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-F9A9F0-07,2026-12-11T17:55:25.395340,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-FLOW-2001,2026-10-22T11:00:15,45.154.255.89,198.51.100.1,443,TCP,external_scanner,TCP SYN Flood Scan,Network,Medium,2.0,Blocked,1,FW-EDGE-01
+EVT-FLOW-2002,2026-10-22T11:05:40,10.0.10.88,8.8.8.8,53,TCP,untrusted_host,DNS Tunneling Query,Network,High,3.0,Logged,1,WS-DEV-12
+EVT-FLOW-2003,2026-10-22T11:15:10,10.0.10.45,10.0.10.45,0,TCP,pam.beesly,Data Staging Archive Created,System,High,3.0,Logged,1,WS-EXEC-09
+EVT-SIM-5AE10C-01,2026-12-11T17:35:17.340559,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-110D23-02,2026-12-11T17:50:17.340559,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-AB3D81-03,2026-12-11T17:52:17.340559,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-1F9953-04,2026-12-11T17:54:17.340559,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-503F01-05,2026-12-11T17:58:17.340559,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-C49FBC-06,2026-12-11T18:05:17.340559,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-99AF35-07,2026-12-11T18:12:17.340559,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-E8A92A-01,2026-12-11T17:35:19.158914,185.220.101.5,10.0.1.5,445,TCP,anonymous,Port Scan Reconnaissance,Network,Medium,2.0,Logged,1,DC-PROD-01
+EVT-SIM-E258FC-02,2026-12-11T17:50:19.158914,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-DDBA11-03,2026-12-11T17:52:19.158914,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-1946AB-04,2026-12-11T17:54:19.158914,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Failed Login Attempt,Authentication,High,3.0,Logged,1,DC-PROD-01
+EVT-SIM-08EDBB-05,2026-12-11T17:58:19.158914,185.220.101.5,10.0.1.5,389,LDAP,adams.smith,Successful Authentication Following Failures,Authentication,Critical,4.0,Allowed,1,DC-PROD-01
+EVT-SIM-EA6E37-06,2026-12-11T18:05:19.158914,185.220.101.5,10.0.1.5,8080,HTTP,adams.smith,Exploit Execution: CVE-2024-21413 Moniker Link,System,Critical,4.0,Logged,1,DC-PROD-01
+EVT-SIM-F2EE3E-07,2026-12-11T18:12:19.158914,10.0.1.5,185.220.101.5,4444,TCP,NT AUTHORITY\SYSTEM,Command & Control Beaconing,Network,Critical,4.0,Logged,1,DC-PROD-01

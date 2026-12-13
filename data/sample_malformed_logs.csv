@@ -1,0 +1,5 @@
+event_id,timestamp,event_type,category,severity,username,source_ip,dest_ip,port,action_taken,asset_id
+EVT-CORRUPT-01,,Failed Login,Authentication,High,test.user,192.168.1.1,10.0.1.5,443,Logged,DC-PROD-01
+EVT-CORRUPT-02,not_a_valid_date,Failed Login,Authentication,High,test.user,192.168.1.1,10.0.1.5,443,Logged,DC-PROD-01
+EVT-CORRUPT-03,2026-10-22T12:00:00Z,,Authentication,High,test.user,192.168.1.1,10.0.1.5,443,Logged,DC-PROD-01
+EVT-AUTH-1001,2026-10-22T12:05:00Z,Failed Login,Authentication,High,test.user,192.168.1.1,10.0.1.5,443,Logged,DC-PROD-01

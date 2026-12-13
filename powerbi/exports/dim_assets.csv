@@ -1,0 +1,7 @@
+asset_id,name,ip_address,asset_type,department,criticality,criticality_weight,status
+DC-PROD-01,Primary Domain Controller,10.0.1.5,Domain Controller,Identity & Access Infrastructure,Critical,1.5,Active
+SRV-PAYMENT-01,PCI-DSS Payment Gateway API,10.0.2.14,Server,Financial Engineering,Critical,1.5,Active
+SRV-DB-CLUSTER,Customer Postgres Cluster Primary,10.0.3.20,Database,Data Platforms,High,1.25,Active
+FW-EDGE-01,Edge Perimeter Firewall,198.51.100.1,Firewall,Network Operations,High,1.25,Active
+WS-EXEC-09,CFO Executive Laptop,10.0.10.45,Workstation,Finance,Medium,1.0,Active
+WS-DEV-12,Lead Software Engineer Workstation,10.0.10.88,Workstation,Product Engineering,Low,0.75,Active

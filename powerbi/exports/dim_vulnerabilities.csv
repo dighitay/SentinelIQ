@@ -1,0 +1,6 @@
+cve_id,title,cvss_score,severity,is_cisa_kev,remediation
+CVE-2024-21413,Microsoft Outlook Remote Code Execution Vulnerability (Moniker Link),9.8,Critical,1,Apply Microsoft Security Update KB5034129 immediately.
+CVE-2023-4966,Citrix NetScaler ADC / Gateway Information Disclosure (Citrix Bleed),9.4,Critical,1,Upgrade NetScaler firmware to fixed versions and invalidate all active sessions.
+CVE-2021-44228,Apache Log4j2 JNDI Remote Code Execution (Log4Shell),10.0,Critical,1,Upgrade to Log4j 2.17.1 or remove JndiLookup class from classpath.
+CVE-2023-38606,Apple WebKit / Kernel State Operation Vulnerability,7.8,High,1,Update to macOS Sonoma 14.1 / iOS 17.1.
+CVE-2024-30078,Windows Wi-Fi Driver Remote Code Execution Vulnerability,8.8,High,0,Deploy June 2024 Windows cumulative update.

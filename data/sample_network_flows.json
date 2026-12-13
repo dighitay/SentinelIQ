@@ -1,0 +1,41 @@
+[
+  {
+    "event_id": "EVT-FLOW-2001",
+    "timestamp": "2026-10-22T11:00:15Z",
+    "event_type": "TCP SYN Flood Scan",
+    "category": "Network",
+    "severity": "Medium",
+    "username": "external_scanner",
+    "source_ip": "45.154.255.89",
+    "dest_ip": "198.51.100.1",
+    "port": 443,
+    "action_taken": "Blocked",
+    "asset_id": "FW-EDGE-01"
+  },
+  {
+    "event_id": "EVT-FLOW-2002",
+    "timestamp": "2026-10-22T11:05:40Z",
+    "event_type": "DNS Tunneling Query",
+    "category": "Network",
+    "severity": "High",
+    "username": "untrusted_host",
+    "source_ip": "10.0.10.88",
+    "dest_ip": "8.8.8.8",
+    "port": 53,
+    "action_taken": "Logged",
+    "asset_id": "WS-DEV-12"
+  },
+  {
+    "event_id": "EVT-FLOW-2003",
+    "timestamp": "2026-10-22T11:15:10Z",
+    "event_type": "Data Staging Archive Created",
+    "category": "System",
+    "severity": "High",
+    "username": "pam.beesly",
+    "source_ip": "10.0.10.45",
+    "dest_ip": "10.0.10.45",
+    "port": 0,
+    "action_taken": "Logged",
+    "asset_id": "WS-EXEC-09"
+  }
+]

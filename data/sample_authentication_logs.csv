@@ -1,0 +1,11 @@
+event_id,timestamp,event_type,category,severity,username,source_ip,dest_ip,port,action_taken,asset_id
+EVT-AUTH-1001,2026-10-22T08:15:20Z,Failed Login,Authentication,High,sarah.connor,198.51.100.42,10.0.1.5,445,Logged,DC-PROD-01
+EVT-AUTH-1002,2026-10-22T08:16:05Z,Failed Login,Authentication,High,sarah.connor,198.51.100.42,10.0.1.5,445,Logged,DC-PROD-01
+EVT-AUTH-1003,2026-10-22T08:17:11Z,Failed Login,Authentication,High,sarah.connor,198.51.100.42,10.0.1.5,445,Logged,DC-PROD-01
+EVT-AUTH-1004,2026-10-22T08:20:44Z,Successful Login,Authentication,Low,sarah.connor,198.51.100.42,10.0.1.5,445,Allowed,DC-PROD-01
+EVT-AUTH-1005,2026-10-22T08:30:12Z,Privilege Escalation,System,Critical,sarah.connor,10.0.1.5,10.0.1.5,0,Logged,DC-PROD-01
+EVT-AUTH-1006,2026-10-22T09:05:00Z,Port Scan Reconnaissance,Network,Medium,anonymous,185.220.101.5,10.0.2.14,8080,Blocked,SRV-PAYMENT-01
+EVT-AUTH-1007,2026-10-22T09:15:30Z,Database Query Spike,Access Control,Low,db_service_user,10.0.3.20,10.0.3.20,5432,Allowed,SRV-DB-CLUSTER
+EVT-AUTH-1008,2026-10-22T09:40:15Z,Kerberos Ticket Request,Authentication,Low,michael.scott,192.168.1.105,10.0.1.5,88,Allowed,DC-PROD-01
+EVT-AUTH-1009,2026-10-22T10:00:22Z,Failed Login,Authentication,Medium,dwight.schrute,192.168.1.108,10.0.10.45,3389,Blocked,WS-EXEC-09
+EVT-AUTH-1010,2026-10-22T10:25:50Z,Command & Control Beacon,Network,Critical,NT AUTHORITY\SYSTEM,10.0.1.5,185.220.101.5,4444,Logged,DC-PROD-01

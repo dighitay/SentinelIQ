@@ -1,0 +1,21 @@
+event_id,timestamp,event_type,category,severity,username,source_ip,dest_ip,port,action_taken,asset_id
+EVT-TEST-001,2026-12-10T09:15:00Z,Failed Login,Authentication,High,alice,192.168.1.10,10.0.0.5,443,Blocked,DC-PROD-01
+EVT-TEST-002,2026-12-10T09:18:00Z,Successful Login,Authentication,Low,,,10.0.0.5,443,Allowed,DC-PROD-01
+EVT-TEST-003,2026-12-10T09:22:00Z,Port Scan,Network,High,charlie,203.0.113.45,,22,Blocked,FW-EDGE-02
+EVT-TEST-004,2026-12-10T09:25:00Z,Malware Detected,Endpoint,Critical,diana,198.51.100.23,10.0.0.12,445,Quarantined,WS-FIN-04
+EVT-TEST-005,2026-12-10T09:30:00Z,File Access,Endpoint,Medium,alice,192.168.1.10,10.0.0.15,,Logged,WS-HR-03
+EVT-TEST-006,2026-12-10T09:35:00Z,Failed Login,Authentication,High,alice,192.168.1.10,10.0.0.5,443,Blocked,
+EVT-TEST-007,2026-12-10T09:40:00Z,Data Transfer,Network,Medium,,192.168.1.11,,8443,Allowed,SRV-APP-02
+EVT-TEST-008,2026-12-10T09:45:00Z,Privilege Escalation,Endpoint,Critical,admin,,10.0.0.2,3389,Investigating,SRV-DB-01
+EVT-TEST-009,,Phishing Click,Email,High,carol,192.168.1.25,10.0.0.30,443,Blocked,WS-MKT-05
+EVT-TEST-010,2026-12-10T09:55:00Z,,Authentication,Low,dave,192.168.1.30,10.0.0.5,,Allowed,DC-PROD-01
+EVT-TEST-011,,Failed Login,Authentication,High,,192.168.1.10,10.0.0.5,443,Blocked,DC-PROD-01
+EVT-TEST-012,not_a_valid_date,Failed Login,Authentication,High,bob,,10.0.0.5,443,Blocked,
+EVT-TEST-013,2026-12-10T10:05:00Z,,Authentication,High,charlie,192.168.1.12,,443,Logged,DC-PROD-01
+EVT-TEST-014,,,Endpoint,Critical,,198.51.100.90,10.0.0.12,445,Quarantined,WS-FIN-04
+EVT-TEST-015,2026-12-10T10:15:00Z,Port Scan,Network,High,erin,not_an_ip,10.0.0.8,,Blocked,FW-EDGE-02
+EVT-TEST-016,2026-12-10T10:20:00Z,Failed Login,Authentication,High,,192.168.1.10,10.0.0.5,443,Blocked,
+EVT-TEST-017,2026-12-10T10:25:00Z,Unusual Process,Endpoint,Unknown,frank,,,abc,Logged,
+EVT-TEST-018,2026-12-10T10:30:00Z,,Network,Critical,grace,198.51.100.120,10.0.0.25,443,Investigating,SRV-FILE-01
+EVT-TEST-019,,Phishing Click,Email,High,,192.168.1.25,10.0.0.30,443,Blocked,WS-MKT-05
+EVT-TEST-020,2026-12-10T10:40:00Z,Failed Login,Authentication,High,henry,192.168.1.55,10.0.0.5,,Blocked,

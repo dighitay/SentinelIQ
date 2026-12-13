@@ -1,0 +1,16 @@
+2026-12-12 00:33:35,020 [ERROR] Failed to export fact_security_events.csv: (sqlite3.OperationalError) no such table: security_events
+[SQL: SELECT security_events.id AS security_events_id, security_events.event_id AS security_events_event_id, security_events.batch_id AS security_events_batch_id, security_events.timestamp AS security_events_timestamp, security_events.source_ip AS security_events_source_ip, security_events.dest_ip AS security_events_dest_ip, security_events.port AS security_events_port, security_events.protocol AS security_events_protocol, security_events.username AS security_events_username, security_events.event_type AS security_events_event_type, security_events.category AS security_events_category, security_events.severity AS security_events_severity, security_events.severity_score AS security_events_severity_score, security_events.action_taken AS security_events_action_taken, security_events.is_suspicious AS security_events_is_suspicious, security_events.asset_id AS security_events_asset_id, security_events.raw_payload AS security_events_raw_payload, security_events.created_at AS security_events_created_at 
+FROM security_events]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-12 00:34:18,541 [INFO] Exported fact_security_events.csv (185 rows, 14 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\fact_security_events.csv
+2026-12-12 00:34:18,549 [INFO] Exported dim_assets.csv (6 rows, 8 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\dim_assets.csv
+2026-12-12 00:34:18,560 [INFO] Exported dim_vulnerabilities.csv (5 rows, 6 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\dim_vulnerabilities.csv
+2026-12-12 00:34:18,567 [INFO] Exported bridge_asset_vulnerabilities.csv (4 rows, 4 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\bridge_asset_vulnerabilities.csv
+2026-12-12 00:34:18,582 [INFO] Exported fact_incidents.csv (23 rows, 9 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\fact_incidents.csv
+2026-12-12 00:34:18,583 [INFO] Power BI refresh completed successfully (5 tables exported).
+2026-12-12 00:43:56,249 [INFO] Exported fact_security_events.csv (185 rows, 14 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\fact_security_events.csv
+2026-12-12 00:43:56,257 [INFO] Exported dim_assets.csv (6 rows, 8 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\dim_assets.csv
+2026-12-12 00:43:56,265 [INFO] Exported dim_vulnerabilities.csv (5 rows, 6 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\dim_vulnerabilities.csv
+2026-12-12 00:43:56,273 [INFO] Exported bridge_asset_vulnerabilities.csv (4 rows, 4 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\bridge_asset_vulnerabilities.csv
+2026-12-12 00:43:56,284 [INFO] Exported fact_incidents.csv (23 rows, 9 cols) -> C:\Users\Dighita\.gemini\antigravity\scratch\sentineliq\powerbi\exports\fact_incidents.csv
+2026-12-12 00:43:56,284 [INFO] Power BI refresh completed successfully (5 tables exported).
