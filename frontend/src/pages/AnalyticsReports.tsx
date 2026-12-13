@@ -145,7 +145,7 @@ export const AnalyticsReports: React.FC = () => {
 
         <div className="flex items-center gap-2.5">
           <a
-            href="/api/eda/report"
+            href="https://sentineliq-backend-hf31.onrender.com/api/eda/report"
             className="flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-sentinel-850 border border-sentinel-700/60 hover:border-cyan-500/60 text-xs font-medium text-cyan-300"
           >
             <Download className="w-3.5 h-3.5" />
